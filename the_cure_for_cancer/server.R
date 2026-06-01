@@ -8,6 +8,7 @@
 #
 
 library(shiny)
+library(DT)
 
 cancer_data <- read.csv("data/Cureallaria.csv", stringsAsFactors = TRUE)
 
